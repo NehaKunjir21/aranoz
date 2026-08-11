@@ -1,0 +1,377 @@
+/* * {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+} */
+.nav-item {
+    margin: 10px;
+    font-weight: 600;
+}
+
+.icons {
+    margin-left: 150px;
+    display: none;
+
+}
+.home {
+    background-image: url(../Images/bg.png);
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-position: center center;
+    position: relative;
+    margin-bottom: 100px;
+    background-size: cover;
+
+}
+.home img {
+    
+    display: none;
+}
+.home h1 {
+    color: black;
+    font-size: 30px;
+    font-weight: bold;
+    position: absolute;
+    left: 50px;
+    top: 100px;
+    line-height: 40px;
+}
+
+.home p {
+    width: 80%;
+    position: absolute;
+    left: 50px;
+    top: 200px;
+    line-height: 30px;
+}
+
+.home button {
+    height: 50px;
+    width: 150px;
+    position: absolute;
+    left: 50px;
+    top: 350px;
+    color: white;
+    font-weight: bold;
+    border: none;
+    background-color: #FF2B44;
+}
+.pr1{
+    font-size: 25px;
+    margin-left: 25px;
+    font-weight: bold;
+    color: gray;
+}
+.week{
+    background-image: url(../Images/bg2.png);
+    height: 120vh;
+    background-repeat: no-repeat;
+    background-position: center center;
+    position: relative;
+    margin-bottom: 100px;
+    background-size: cover;
+}
+.w1{
+    display: flex;
+    justify-content: space-around;
+    margin-left: -12px;
+}
+.w1 span{
+    color: gray;
+    font-weight: bold;
+}
+.w1 h4{
+    font-weight: bold;
+    margin-left: -20px;
+}
+.ovl img{
+    position: absolute;
+    top: 250px;
+    left: 250px;
+    display: none;
+}
+.w2{
+    position: relative;
+    top: 100px;
+    left: -10px;
+}
+.w2 h2{
+    font-size: 50px;
+    width: 90%;
+    font-weight: bold;
+}
+.btn1{
+    background-color: #FF3440;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+
+    
+}
+.sub{
+    background-image: url(../Images/imgi_21_subscribe_area.png);
+     height: 80vh;
+    background-repeat: no-repeat;
+    background-position: center center;
+    position: relative;
+    margin-bottom: 100px;
+    background-size: cover;
+
+}
+.sub h6{
+    position: absolute;
+   left: 85px;
+   top: 150px;
+   color: red;
+   font-weight: lighter;
+}
+.sub h2{
+     position: absolute;
+   left: 60px;
+   top: 180px;
+   width: 60%;
+   font-weight: bold;
+   text-align: center;
+}
+.sub2{
+     position: absolute;
+   left: 35px;
+   top: 290px;
+   width: 250px;
+   height: 50px;
+}
+.img1 img{
+    height: 38.85px;
+    width: 40.5px;
+}
+.img2 img{
+    height: 38.85px;
+    width: 40.5px;
+}
+.img1{
+    margin-left: 40px;
+}
+.img2{
+     margin-left: 40px;
+}
+.footer1 a{
+    color: #444444;
+}
+
+
+
+
+
+
+
+@media only screen and (min-width:760px){
+     .home img {
+        display: none;
+        height: 100px;
+        width: 500px;
+        top: 100px;
+        left: 470px;
+    }
+    
+    .home h1 {
+
+        font-size: 40px;
+        width: 50%;
+        position: absolute;
+        left: 50px;
+        top: 150px;
+        line-height: 50px;
+    }
+
+    .home p {
+        width: 50%;
+        position: absolute;
+        left: 50px;
+        top: 250px;
+    }
+
+    .home button {
+        height: 50px;
+        width: 150px;
+        position: absolute;
+        left: 50px;
+        top: 370px;
+
+    }
+
+     .product {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+    }
+
+    .product img {
+        height: 351px;
+        width: 330px;
+    }
+
+    .product1 {
+        font-size: 40px;
+        color: black;
+        font-weight: bold;
+    }
+    .w2{
+    position: relative;
+    top: 200px;
+    left: -10px;
+}
+.sub{
+    background-image: url(../Images/imgi_21_subscribe_area.png);
+     height: 50vh;
+    background-repeat: no-repeat;
+    background-position: center center;
+    position: relative;
+    margin-bottom: 100px;
+    background-size: cover;
+
+}
+.sub h6{
+    position: absolute;
+   left: 320px;
+   top: 100px;
+   color: red;
+   font-weight: lighter;
+}
+.sub h2{
+     position: absolute;
+   left: 65px;
+   font-size: 30px;
+   top: 125px;
+   width: 80%;
+   color: black;
+   font-weight: bold;
+   text-align: center;
+}
+.sub2{
+     position: absolute;
+   left: 205px;
+   top: 180px;
+   width: 350px;
+   height: 50px;
+}
+.img1 img{
+    height: 68.76px;
+    width: 117.2px;
+}
+.img1{
+    margin: 30px;
+}
+.img2 img{
+     height: 68.76px;
+    width: 117.2px;
+}
+.img2{
+     margin: 30px;
+}
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+@media only screen and (min-width:992px){
+     .icons {
+        display: block;
+    }
+     .home img {
+        display: block;
+        height: 500px;
+        left: 800px;
+    }
+     .home h1 {
+
+        font-size: 70px;
+        width: 30%;
+        left: 100px;
+        top: 150px;
+        line-height: 100px;
+    }
+
+    .home p {
+        width: 50%;
+        position: absolute;
+        left: 100px;
+        top: 350px;
+        font-size: 20px;
+    }
+
+    .home button {
+        height: 50px;
+        width: 150px;
+        position: absolute;
+        left: 100px;
+        top: 450px;
+
+    }
+    .ovl img{
+        display: block;
+    position: absolute;
+    top: 250px;
+    left: 250px;
+}
+.w2{
+    position: relative;
+    top: 300px;
+    left: -10px;
+}
+.sub{
+     height: 80vh;
+}
+.sub h6{
+    position: absolute;
+   left: 690px;
+   top: 190px;
+   font-size: 20px;
+   color: red;
+   font-weight: lighter;
+}
+.sub h2{
+     position: absolute;
+   left: 465px;
+   font-size: 50px;
+   top: 220px;
+   width: 40%;
+   color: black;
+   font-weight: bold;
+   text-align: center;
+}
+.sub2{
+     position: absolute;
+   left: 500px;
+   top: 370px;
+   width: 550px;
+   height: 50px;
+}
+.img1 img{
+    height: 125px;
+    width: 186px;
+}
+.img1{
+    margin-left: 200px;
+}
+.img2 img{
+     height: 125px;
+    width: 186px;
+}
+.img2{
+     margin-left: 200px;
+}
+
+
+    
+}
